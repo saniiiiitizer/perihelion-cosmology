@@ -1,0 +1,18 @@
+# Raw Pantheon+ dataset (keep folder, ignore data files)
+data/*
+!data/.gitkeep
+
+# Optional: uncomment the next line if you don't want to commit .npz caches
+# results/*.npz
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
